@@ -1,0 +1,449 @@
+:root {
+    --bg-color: #0f0f0f;
+    --card-yellow: #ffe600;
+    --card-pink: #ff5c8a;
+    --card-cyan: #00f0ff;
+    --card-white: #ffffff;
+    --border-brutal: 3px solid #000000;
+    --shadow-brutal: 4px 4px 0px #000000;
+    --shadow-brutal-neon: 4px 4px 0px var(--card-cyan);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Space Grotesk', sans-serif;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: #000;
+    padding-bottom: 50px;
+    padding-left: 15px;
+    padding-right: 15px;
+    overflow-x: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Encabezado / Banner Animado */
+.brutal-hero {
+    background-color: var(--card-yellow);
+    border-bottom: var(--border-brutal);
+    padding-top: 10px;
+    width: 100%;
+    max-width: 500px;
+    box-sizing: border-box;
+    border-left: var(--border-brutal);
+    border-right: var(--border-brutal);
+    border-top: var(--border-brutal);
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+}
+
+.marquee {
+    background: #000;
+    color: #fff;
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 6px 0;
+    white-space: nowrap;
+    overflow: hidden;
+    position: relative;
+    text-transform: uppercase;
+}
+
+.marquee span {
+    display: inline-block;
+    animation: marquee 15s linear infinite;
+}
+
+@keyframes marquee {
+    0% { transform: translateX(0%); }
+    100% { transform: translateX(-50%); }
+}
+
+.hero-inner {
+    padding: 25px 15px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+
+.brutal-badge-top {
+    display: inline-block;
+    background: #000;
+    color: #fff;
+    font-size: 0.7rem;
+    font-weight: 700;
+    padding: 4px 10px;
+    border: 2px solid #000;
+    margin-bottom: 10px;
+    transform: rotate(-2deg);
+}
+
+/* Ajuste para el título principal del Hero */
+.brutal-hero h1 {
+    font-family: 'Syne', sans-serif;
+    /* Reducimos ligeramente el porcentaje visual en vw para evitar desbordes en móviles pequeños */
+    font-size: clamp(2rem, 10vw, 2.6rem);
+    font-weight: 800;
+    letter-spacing: -1px;
+    line-height: 1.1;
+    margin-bottom: 5px;
+    word-break: break-word;
+    max-width: 100%;
+}
+
+/* Ajuste general para los títulos de las tarjetas, incluido "Encuéntranos" */
+.b-card h2 {
+    font-family: 'Syne', sans-serif;
+    font-size: clamp(1.1rem, 5vw, 1.3rem); /* Se adapta de manera fluida */
+    font-weight: 800;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    word-break: break-word; /* Evita que palabras largas rompan la tarjeta */
+    overflow-wrap: break-word;
+}
+
+.subtitle {
+    font-size: 0.9rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+}
+
+.status-box {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    background: #fff;
+    border: 2px solid #000;
+    padding: 4px 12px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    box-shadow: 2px 2px 0px #000;
+}
+
+.dot-pulse {
+    width: 8px;
+    height: 8px;
+    background-color: #ff3333;
+    border-radius: 50%;
+    animation: pulse 1.2s infinite;
+}
+
+@keyframes pulse {
+    0% { transform: scale(0.95); opacity: 0.8; }
+    50% { transform: scale(1.3); opacity: 1; }
+    100% { transform: scale(0.95); opacity: 0.8; }
+}
+
+/* Botones de Acción Rápida (Neobrutalismo) */
+.quick-actions {
+    display: flex;
+    gap: 10px;
+    padding: 15px 0;
+    width: 100%;
+    max-width: 500px;
+    margin: 0 auto;
+    box-sizing: border-box;
+}
+
+.b-btn {
+    flex: 1;
+    border: var(--border-brutal);
+    padding: 14px 6px;
+    text-align: center;
+    text-decoration: none;
+    color: #000;
+    font-weight: 700;
+    font-size: 0.75rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    box-shadow: var(--shadow-brutal);
+    transition: transform 0.1s ease, box-shadow 0.1s ease;
+}
+
+.b-btn i {
+    font-size: 1.2rem;
+}
+
+.btn-yellow { background-color: var(--card-yellow); }
+.btn-pink { background-color: var(--card-pink); }
+.btn-cyan { background-color: var(--card-cyan); }
+
+.b-btn:active {
+    transform: translate(3px, 3px);
+    box-shadow: 1px 1px 0px #000;
+}
+
+/* Contenedor y Tarjetas */
+.brutal-container {
+    width: 100%;
+    max-width: 500px;
+    margin: 0 auto;
+    padding: 0;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.b-card {
+    border: var(--border-brutal);
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: var(--shadow-brutal);
+    position: relative;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.card-cyan { background-color: var(--card-cyan); }
+.card-yellow { background-color: var(--card-yellow); }
+.card-pink { background-color: var(--card-pink); }
+.card-white { background-color: var(--card-white); }
+
+.card-tag {
+    position: absolute;
+    top: -12px;
+    right: 15px;
+    background: #000;
+    color: #fff;
+    font-size: 0.65rem;
+    font-weight: 700;
+    padding: 2px 8px;
+    border: 2px solid #000;
+}
+
+.b-card h2 {
+    font-family: 'Syne', sans-serif;
+    font-size: 1.3rem;
+    font-weight: 800;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* Slider / Mock items de menú */
+.menu-slider-mock {
+    display: flex;
+    gap: 12px;
+    overflow-x: auto;
+    padding-bottom: 8px;
+    width: 100%;
+    justify-content: flex-start;
+}
+
+.menu-item {
+    min-width: 150px;
+    flex: 0 0 auto;
+    background: #fff;
+    border: 2px solid #000;
+    border-radius: 6px;
+    overflow: hidden;
+    box-shadow: 2px 2px 0px #000;
+}
+
+.menu-item img {
+    width: 100%;
+    height: 90px;
+    object-fit: cover;
+    border-bottom: 2px solid #000;
+    display: block;
+}
+
+.menu-info {
+    padding: 8px;
+}
+
+.menu-info h3 {
+    font-size: 0.8rem;
+    font-weight: 700;
+}
+
+.menu-info p {
+    font-size: 0.7rem;
+    color: #555;
+}
+
+/* Grid de Información */
+.info-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+}
+
+.info-box {
+    background: #fff;
+    border: 2px solid #000;
+    padding: 10px 12px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    box-shadow: 2px 2px 0px #000;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.info-box i {
+    font-size: 1.1rem;
+}
+
+/* Mapa estético */
+.map-wrapper {
+    border: 2px solid #000;
+    border-radius: 6px;
+    overflow: hidden;
+    margin-bottom: 10px;
+    box-shadow: 2px 2px 0px #000;
+    width: 100%;
+}
+
+.map-direct-btn {
+    display: block;
+    width: 100%;
+    background: #000;
+    color: #fff;
+    text-align: center;
+    padding: 12px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 0.8rem;
+    border: 2px solid #000;
+    box-sizing: border-box;
+    box-shadow: 2px 2px 0px rgba(255,255,255,0.5);
+    transition: transform 0.1s;
+}
+
+.map-direct-btn:active {
+    transform: scale(0.98);
+}
+
+/* Comunidad */
+.community-box {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    width: 100%;
+}
+
+.community-box i {
+    font-size: 2rem;
+    color: #ff3333;
+}
+
+.community-box h3 {
+    font-size: 0.95rem;
+    font-weight: 800;
+}
+
+.community-box p {
+    font-size: 0.75rem;
+    color: #444;
+}
+
+/* Footer */
+.brutal-footer {
+    text-align: center;
+    margin-top: 35px;
+    color: #fff;
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    width: 100%;
+}
+
+/* Animaciones al hacer Scroll */
+.animate-on-scroll {
+    opacity: 0;
+    transform: translateY(40px) rotate(-1deg);
+    transition: opacity 0.5s cubic-bezier(0.16, 1, 0.3, 1), transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.animate-on-scroll.visible {
+    opacity: 1;
+    transform: translateY(0) rotate(0deg);
+}
+
+/* Tarjetas Expansibles de Info Esencial */
+.expandable-card {
+    cursor: pointer;
+    flex-direction: column;
+    align-items: stretch;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.expandable-card:hover {
+    background-color: #fdfdfd;
+}
+
+.info-box-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.info-box-title {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.info-box-title i {
+    font-size: 1.1rem;
+}
+
+.toggle-icon {
+    font-size: 0.85rem;
+    transition: transform 0.3s ease;
+}
+
+.info-box-content {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.35s ease, padding 0.35s ease;
+    padding: 0 0;
+    font-size: 0.8rem;
+    color: #333;
+    line-height: 1.4;
+    border-top: 0px solid transparent;
+}
+
+.expandable-card.active .info-box-content {
+    max-height: 150px;
+    padding-top: 10px;
+    margin-top: 8px;
+    border-top: 1px dashed #000;
+}
+
+.expandable-card.active .toggle-icon {
+    transform: rotate(180deg);
+}
+
+.info-action-link {
+    display: inline-block;
+    margin-top: 8px;
+    font-weight: 700;
+    color: #000;
+    text-decoration: underline;
+    font-size: 0.75rem;
+}

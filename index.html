@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fiorelli - Pastelería y Café</title>
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="brutal-hero animate-on-scroll">
+        <div class="marquee">
+            <span>• CAFÉ ARTESANAL • PASTELERÍA • PROVIDENCIA • 5.0 ⭐⭐⭐⭐⭐ • </span>
+        </div>
+        <div class="hero-inner">
+            <div class="brutal-badge-top">ABIERTO PRONTO</div>
+            <h1>FIORELLI</h1>
+            <p class="subtitle">Pastelería & Café de Autor</p>
+            <div class="status-box">
+                <span class="dot-pulse"></span> Cerrado • Abre 8:30 AM
+            </div>
+        </div>
+    </header>
+
+    <section class="quick-actions">
+        <a href="https://maps.google.com/?q=Avenida+los+leones+2760+providencia" target="_blank" class="b-btn btn-yellow">
+            <i class="fa-solid fa-location-arrow"></i>
+            <span>Cómo llegar</span>
+        </a>
+        <a href="tel:+56951415212" class="b-btn btn-pink">
+            <i class="fa-solid fa-phone-volume"></i>
+            <span>Llamar</span>
+        </a>
+        <a href="https://instagram.com/fiorelli.cl" target="_blank" class="b-btn btn-cyan">
+            <i class="fa-brands fa-instagram"></i>
+            <span>Instagram</span>
+        </a>
+    </section>
+
+    <main class="brutal-container">
+
+        <section class="b-card card-cyan animate-on-scroll">
+            <div class="card-tag">EXCLUSIVO</div>
+            <h2><i class="fa-solid fa-fire"></i> Los Favoritos</h2>
+            <div class="menu-slider-mock">
+                <div class="menu-item">
+                    <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=400&q=80" alt="Croissant">
+                    <div class="menu-info">
+                        <h3>Croissant Relleno</h3>
+                        <p>Artesanal y crujiente</p>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=400&q=80" alt="Latte">
+                    <div class="menu-info">
+                        <h3>Latte de Autor</h3>
+                        <p>Café de especialidad</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="b-card card-yellow animate-on-scroll">
+            <h2><i class="fa-solid fa-circle-info"></i> Info Esencial</h2>
+            <div class="info-grid">
+                <!-- Tarjeta expansible 1: Ubicación -->
+                <div class="info-box expandable-card" onclick="toggleCard(this)">
+                    <div class="info-box-header">
+                        <div class="info-box-title">
+                            <i class="fa-solid fa-map-pin"></i>
+                            <span>Av. Los Leones 2760, Providencia</span>
+                        </div>
+                        <i class="fa-solid fa-chevron-down toggle-icon"></i>
+                    </div>
+                    <div class="info-box-content">
+                        <p><strong>Ubicación exacta:</strong> Av. Los Leones 2760, comuna de Providencia, Santiago. Contamos con referencias cercanas a pasos de avenidas principales.</p>
+                        <a href="https://maps.google.com/?q=Avenida+los+leones+2760+providencia" target="_blank" class="info-action-link" onclick="event.stopPropagation();">Ver en Google Maps <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+
+                <!-- Tarjeta expansible 2: Horarios -->
+                <div class="info-box expandable-card" onclick="toggleCard(this)">
+                    <div class="info-box-header">
+                        <div class="info-box-title">
+                            <i class="fa-solid fa-clock"></i>
+                            <span>Sábados: 9:00 - 15:00 hrs</span>
+                        </div>
+                        <i class="fa-solid fa-chevron-down toggle-icon"></i>
+                    </div>
+                    <div class="info-box-content">
+                        <p><strong>Horario de atención especial:</strong> Abrimos todos los sábados de 9:00 a 15:00 hrs con nuestra barra de café de especialidad y pastelería artesanal recién horneada hasta agotar stock.</p>
+                    </div>
+                </div>
+
+                <!-- Tarjeta expansible 3: Accesibilidad -->
+                <div class="info-box expandable-card" onclick="toggleCard(this)">
+                    <div class="info-box-header">
+                        <div class="info-box-title">
+                            <i class="fa-solid fa-wheelchair"></i>
+                            <span>Espacio accesible</span>
+                        </div>
+                        <i class="fa-solid fa-chevron-down toggle-icon"></i>
+                    </div>
+                    <div class="info-box-content">
+                        <p><strong>Inclusión y comodidad:</strong> Nuestro local cuenta con acceso plano sin escalones, amplios espacios interiores y facilidades para personas con movilidad reducida.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="b-card card-pink animate-on-scroll">
+            <h2><i class="fa-solid fa-map-location-dot"></i> Encuéntranos</h2>
+            <div class="map-wrapper">
+                <iframe title="Mapa Ubicación" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3329.4173822184086!2d-70.60537!3d-33.442!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzPCsDI2JzMxLjIiUyA3MMKwMzYnMTkuMyJX!5e0!3m2!1ses!2scl!4v1620000000000!5m2!1ses!2scl" width="100%" height="200" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+            <a href="https://maps.google.com/?q=Avenida+los+leones+2760+providencia" target="_blank" class="map-direct-btn">
+                Abrir aplicación de mapas <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+        </section>
+
+        <section class="b-card card-white animate-on-scroll">
+            <div class="community-box">
+                <i class="fa-solid fa-heart pulse-icon"></i>
+                <div>
+                    <h3>+5.000 Seguidores</h3>
+                    <p>¡Únete a nuestra comunidad en Instagram @fiorelli.cl!</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="brutal-footer">
+        <p>FIORELLI PASTELERÍA Y CAFÉ © 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
